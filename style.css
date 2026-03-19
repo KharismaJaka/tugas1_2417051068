@@ -1,0 +1,87 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#1d2553,#2e3b8f);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:350px;
+}
+
+.card{
+    background:#2c3470;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.profile{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+h2{
+    color:white;
+    margin:5px 0;
+}
+
+.bio{
+    color:#cbd2ff;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.github{
+    background:#5b6cff;
+}
+
+.linkedin{
+    background:#536dfe;
+}
+
+.instagram{
+    background:#4c63ff;
+}
+
+.connect{
+    background:#ff4b5c;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+
+h3{
+    color:white;
+    margin-top:20px;
+}
+
+.video{
+    margin-top:10px;
+}
+
+.caption{
+    color:#cbd2ff;
+    font-size:13px;
+    margin-top:10px;
+}
